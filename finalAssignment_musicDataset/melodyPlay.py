@@ -66,6 +66,7 @@ def create_sequence(note_sequence, duration_ms=500):
 # Example sequence (You can replace this with your sequence)
 #sequence = "C C G G A A G F F E E D D C G G F F E E D G G F F E E D C C G G A A G F F E E D D C".split()
 sequence = "BDDgEARagadGCCdddEgfgcDEAGBDEFgA"
+sequence = "RfgfFdcgagfaaagfgfddcgagfRfgfFdcgagfaaagfgfddcgagfRffffgfcFgRccccagfRccaagfdfRdddcgggagfRfgfFdcgagfaaagfgfddcgagfRfffGgfcFgRccccagfRccaagfdfRdddcgggagfRfgfFdcgagfaaagfgfddcgagfRfffGgfcFgRccccagfRccaagfdfRdddcgggagfRfgfFdcgagfaaagfgfddcgagfRaaagfgfddcgagfRaaagfgfddcgagf"
 
 # Create the sequence
 song = create_sequence(sequence, duration_ms=500)  # 500ms per note
