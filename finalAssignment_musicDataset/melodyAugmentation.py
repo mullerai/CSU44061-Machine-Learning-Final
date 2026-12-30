@@ -1,6 +1,6 @@
 from random import randint
 
-REST_FREQUENCY = 0.08
+REST_FREQUENCY = 0.04
 
 lines = []
 
